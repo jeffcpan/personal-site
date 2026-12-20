@@ -10,6 +10,7 @@ export const profile = {
     email: "jeffcpan@gmail.com",
     linkedin: "https://www.linkedin.com/in/jeffrey-pan2",
     github: "https://github.com/jeffcpan",
+    resume: "/Jeff_Pan_Resume.pdf",
   },
 };
 
