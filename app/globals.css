@@ -96,16 +96,22 @@ h1, h2, h3 { margin: 0; font-weight: 600; }
   display: flex; align-items: center; justify-content: flex-end; gap: 12px; min-height: 40px;
   background: none; border: 0; padding: 0; cursor: pointer; color: var(--ink-2); font: 13px var(--fb), sans-serif;
 }
-.rail .name { opacity: 0; transform: translateX(6px); transition: opacity .3s, transform .3s; }
+.rail button { position: relative; }
+.rail .name { position: absolute; right: calc(100% + 10px); white-space: nowrap; opacity: 0; transform: translateX(6px); transition: opacity .3s, transform .3s; }
 .rail:hover .name, .rail button:focus-visible .name, .rail .on .name { opacity: 1; transform: none; }
 .rail .mark {
   display: grid; place-items: center; width: 22px; height: 22px; border-radius: 3px;
   border: 1px solid currentColor; font: 700 11px/1 var(--fs), serif; transition: background .3s, color .3s, border-color .3s;
 }
+.rail .mark { background: rgba(239, 233, 222, .88); color: var(--ink); border-color: rgba(30, 38, 36, .55); box-shadow: 0 1px 6px rgba(30, 38, 36, .18); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
+.rail .name { background: rgba(239, 233, 222, .88); color: var(--ink); padding: 3px 8px; border-radius: 3px; box-shadow: 0 1px 6px rgba(30, 38, 36, .15); }
+.rail button:hover .mark { border-color: var(--seal); color: var(--seal); }
 .rail .on { color: var(--ink); }
 .rail .on .mark { background: var(--seal); border-color: var(--seal); color: #fbf3ea; }
-.rail.dark button { color: #c9cfd3; }
+.rail.dark button { color: #e3e6e8; }
+.rail.dark .mark, .rail.dark .name { background: rgba(22, 29, 38, .78); color: #e3e6e8; border-color: rgba(227, 230, 232, .5); }
 .rail.dark .on { color: #f3eee4; }
+.rail.dark .on .mark { background: var(--seal); border-color: var(--seal); color: #fbf3ea; }
 .progress { position: absolute; z-index: 25; left: 0; right: 0; bottom: 0; height: 2px; background: rgba(30, 38, 36, .08); }
 .progress div { height: 100%; background: var(--seal); transform-origin: left; transform: scaleX(0); }
 
