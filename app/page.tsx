@@ -12,6 +12,7 @@ export default function Home() {
           <a href="#menu">Menu</a>
           <a href="#path">Path</a>
           <a href={links.github} target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href={links.resume} target="_blank" rel="noopener">Resume</a>
           <a href={`mailto:${links.email}`}>Email</a>
         </nav>
       </header>
@@ -82,6 +83,7 @@ export default function Home() {
             <li><a href={`mailto:${links.email}`}>{links.email}</a></li>
             <li><a href={links.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
             <li><a href={links.github} target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href={links.resume} target="_blank" rel="noopener">Resume (PDF)</a></li>
           </ul>
         </div>
         <p className="wrap fine">{profile.location} · Illustrations generated with Canva and Gemini.</p>
