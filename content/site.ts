@@ -66,7 +66,7 @@ export const chapters: Chapter[] = [
       "My running scorecard for every restaurant, bar, cafe and food truck in Ann Arbor, scored out of 10 under one published method.",
       "Next.js with an embedded Sanity studio for reviews, a MapLibre map synced to the ratings, and community scores with sign-in, rate limits and moderation on Supabase.",
     ],
-    link: { href: "https://pan-seared.vercel.app", label: "Visit Pan Seared" },
+    link: { href: "https://pan-seared.com", label: "Visit Pan Seared" },
   },
   {
     id: "recipe-app",
@@ -176,7 +176,7 @@ export const menu: Course[] = [
     summary: "Every Ann Arbor restaurant, scored out of 10.",
     detail: "Reviews written in an embedded Sanity studio, a ratings list synced to a MapLibre map on OpenStreetMap tiles, and community ratings with abuse controls and an admin moderation queue.",
     stack: ["Next.js", "TypeScript", "Sanity", "Supabase Auth", "MapLibre"],
-    url: "https://pan-seared.vercel.app",
+    url: "https://pan-seared.com",
   },
   {
     course: "Main",
